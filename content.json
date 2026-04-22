@@ -1,0 +1,135 @@
+
+{
+  "math": {
+    "Basic Angular Geometry": {
+      "Linear Pair": {
+        "explanation": "ENGLISH : \n\nA linear pair is a pair of adjacent angles that lie on a straight line, so their sum is always 180°. For example, if one angle is 70°, the other angle must be 110° to form a straight line.\n\nHINDI:\n\nलीनियर पेयर दो पास-पास के कोण होते हैं जो एक सीधी रेखा पर बनते हैं, इसलिए उनका योग हमेशा 180° होता है। उदाहरण के लिए, अगर एक कोण 70° है, तो दूसरा कोण 110° होगा ताकि सीधी रेखा बने।",
+        "quiz": [
+          {
+            "question": "What is the sum of a linear pair?",
+            "options": ["90", "180", "360"],
+            "answer": "180"
+          },
+          {
+            "question": "Linear pair forms a?",
+            "options": ["Triangle", "Line", "Circle"],
+            "answer": "Line"
+          },
+          {
+            "question": "Angles are?",
+            "options": ["Adjacent", "Opposite", "Random"],
+            "answer": "Adjacent"
+          }
+        ]
+      },
+
+      "Alternate Angles": {
+        "explanation": "ENGLISH: \n\nAlternate angles are formed when a transversal cuts two parallel lines, and these angles are equal to each other. They lie on opposite sides of the transversal. For example, if one angle is 60°, the alternate angle will also be 60°.\n\nHINDI:\n\nवैकल्पिक कोण तब बनते हैं जब एक रेखा दो समानांतर रेखाओं को काटती है, और ये कोण एक-दूसरे के बराबर होते हैं। ये ट्रांसवर्सल के विपरीत पक्षों पर होते हैं। उदाहरण के लिए, अगर एक कोण 60° है, तो दूसरा भी 60° होगा।",
+        "quiz": [
+          {
+           "question": "When a transversal cuts two parallel lines, what is the relation between alternate angles?",
+           "options": ["Equal", "Sum is 90°", "Sum is 180°", "Not related"],
+           "answer": "Equal"
+         },
+         {
+          "question": "If one alternate angle is 65°, what is the other alternate angle?",
+          "options": ["65°", "115°", "90°", "45°"],
+          "answer": "65°"
+         },
+         {
+         "question": "Where are alternate angles located?",
+         "options": [
+         "Same side of transversal",
+         "Opposite sides of transversal",
+         "On the same line",
+         "Inside only"
+        ],
+          "answer": "Opposite sides of transversal"
+        }
+        ]
+      },
+
+      "Corresponding Angles": {
+        "explanation": "ENGLISH: \n\nCorresponding angles are formed when a transversal cuts two parallel lines, and they are equal in measure. They are located in the same relative position at each intersection. For example, if one angle is 45°, the corresponding angle will also be 45°.\n\nHINDI:\n\nसमतुल्य कोण तब बनते हैं जब एक रेखा दो समानांतर रेखाओं को काटती है, और ये कोण बराबर होते हैं। ये दोनों इंटरसेक्शन पर एक ही स्थिति में होते हैं। उदाहरण के लिए, अगर एक कोण 45° है, तो दूसरा भी 45° होगा।",
+        "quiz": [
+      {
+        "question": "What is the relation between corresponding angles when a transversal cuts two parallel lines?",
+       "options": ["Equal", "Sum is 180°", "Sum is 90°", "Not related"],
+       "answer": "Equal"
+      },
+      {
+        "question": "If one corresponding angle is 50°, what is the other corresponding angle?",
+        "options": ["50°", "130°", "90°", "40°"],
+        "answer": "50°"
+      },
+      {
+        "question": "Where are corresponding angles located?",
+        "options": [
+          "Same relative position at each intersection",
+          "Opposite sides of transversal",
+          "On the same straight line",
+          "Inside only"
+  ],
+        "answer": "Same relative position at each intersection"
+      }
+]
+      },
+
+      "Supplementary Angles": {
+        "explanation": "ENGLISH: \n\nSupplementary angles are two angles whose sum is 180°. They may or may not be adjacent, but together they form a straight angle. For example, if one angle is 80°, the other angle will be 100°.\n\nHINDI:\n\nपूरक कोण वे दो कोण होते हैं जिनका योग 180° होता है। ये पास-पास हो सकते हैं या नहीं, लेकिन मिलकर एक सीधा कोण बनाते हैं। उदाहरण के लिए, अगर एक कोण 80° है, तो दूसरा कोण 100° होगा।",
+        "quiz": [
+  {
+    "question": "What is the sum of supplementary angles?",
+    "options": ["180°", "90°", "360°", "45°"],
+    "answer": "180°"
+  },
+  {
+    "question": "If one angle is 75°, what is the supplementary angle?",
+    "options": ["105°", "75°", "90°", "115°"],
+    "answer": "105°"
+  },
+  {
+    "question": "Which of the following pairs are supplementary?",
+    "options": ["60° and 120°", "45° and 45°", "30° and 30°", "90° and 45°"],
+    "answer": "60° and 120°"
+  }
+]
+      }
+    }
+  },
+
+  "physics": {
+    "Centre of Mass": {
+      "Centre of Mass": {
+        "explanation": "ENGLISH: \n\nThe centre of mass is the point where the entire mass of a body is considered to be concentrated. It is the balance point of an object. For example, for two equal masses placed at equal distances, the centre of mass lies exactly in the middle.\n\nHINDI:\n\nद्रव्यमान केंद्र वह बिंदु होता है जहाँ किसी वस्तु का पूरा द्रव्यमान केंद्रित माना जाता है। यह वस्तु का संतुलन बिंदु होता है। उदाहरण के लिए, यदि दो समान द्रव्यमान समान दूरी पर रखे हों, तो उनका द्रव्यमान केंद्र बीच में होता है।",
+        "quiz": [
+  {
+    "question": "What is the centre of mass?",
+    "options": [
+      "Point where mass is concentrated",
+      "Heaviest part of object",
+      "Edge of object",
+      "Highest point"
+    ],
+    "answer": "Point where mass is concentrated"
+  },
+  {
+    "question": "For two equal masses placed equally apart, where is the centre of mass?",
+    "options": ["Middle point", "Left side", "Right side", "Anywhere"],
+    "answer": "Middle point"
+  },
+  {
+    "question": "Why is centre of mass important?",
+    "options": [
+      "It helps in balance",
+      "It changes weight",
+      "It increases speed",
+      "It reduces size"
+    ],
+    "answer": "It helps in balance"
+  }
+]
+      }
+    }
+  }
+}
